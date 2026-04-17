@@ -82,8 +82,8 @@ Sample credentials (if enabled in your UI/data):
 - Add file upload persistence (server storage / cloud storage).
 
 # 11. Author
-- **Name**: Gurram Chandini  
-- **Role**: Frontend  
-- **LinkedIn URL**: `https://www.linkedin.com/in/chandini-gurram-790b95317/`
+- **Name**: Bathula Vinay  
+- **Role**: backend  
+- **LinkedIn URL**: `https://www.linkedin.com/in/bathula-vinay-86920732b`
 
 
