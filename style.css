@@ -1,0 +1,565 @@
+/* Reset */
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #fdfdfd;
+  color: #333;
+}
+/* Navbar*/
+.navbar-brand {
+    font-family: 'Fredoka', sans-serif;       /* Rounded, bubbly feel */
+    font-weight: 700;                         /* Extra bold */
+    font-size: 2rem;                          /* Adjust size as needed */
+    color: #4a00e0;                           /* Vibrant purple/blue for modern look */
+    letter-spacing: 1px;
+    text-transform: uppercase;                /* Optional – makes it punchier */
+    
+    /* Bubble/pop effect with layered shadows */
+    text-shadow: 3px 3px 0 #ca2691;
+    /* Multi-color 3D pop – change colors to match your theme (additional offsets can be added) */
+    /* Slant / tilt effect (bubble slant words) */
+    transform: skewX(-12deg);                 /* Negative = right-leaning slant */
+    display: inline-block;                    /* Important for transform */
+    
+    transition: all 0.3s ease;                /* Smooth hover */
+  }
+
+  .navbar-brand:hover {
+    transform: skewX(-12deg) scale(1.08);     /* Slight grow on hover */
+    text-shadow: 
+      4px 4px 0 #200d6b, 
+      8px 8px 0 #4b1d7f, 
+      12px 12px 0 #5148b2;
+  }
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 100vh;
+  background-image: url('assets/homepage-bg-img.jpg');  /* Put your chosen image here */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;  /* Change text to white for contrast on dark overlay */
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.55);  /* 55% darkness – adjust 0.45–0.70 as needed */
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;  /* Above the overlay */
+  max-width: 900px;
+  padding: 0 20px;
+}
+
+.project-title {
+  font-size: 3.8rem !important;
+  font-weight: bold;
+  margin-bottom: 1.2rem;
+  text-shadow: 0 3px 10px rgba(0,0,0,0.7);  /* Helps text pop even more */
+  color: white;
+}
+
+.project-desc {
+  font-size: 1.4rem;
+  max-width: 720px;
+  margin: 0 auto;
+  line-height: 1.6;
+  color: #f0f0f0;  /* Slightly off-white for softer look */
+}
+
+/* Optional: Make title even bolder on mobile */
+@media (max-width: 768px) {
+  .project-title {
+    font-size: 2.8rem;
+  }
+  .project-desc {
+    font-size: 1.2rem;
+  }
+}
+
+/* Flowchart Section */
+/* FLOW SECTION */
+
+.flow-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:40px;
+    margin-top:40px;
+}
+
+/* FLOW STEP */
+
+.flow-step{
+    display:flex;
+    align-items:center;
+}
+
+/* CARD DESIGN */
+
+.flow-step .card{
+    width:220px;
+    padding:25px 20px;
+    border-radius:12px;
+    text-align:center;
+    background:white;
+    transition:0.3s;
+    
+    /* Professional shadow */
+    box-shadow:0 6px 20px rgba(0,0,0,0.12);
+}
+
+/* Hover effect */
+
+.flow-step .card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* STEP NUMBER */
+
+.step-number{
+    width:40px;
+    height:40px;
+    margin:auto;
+    margin-bottom:15px;
+    
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:50%;
+    background:#0d6efd;
+    color:white;
+    font-weight:bold;
+}
+
+/* ARROW */
+
+.step-arrow{
+    font-size:28px;
+    margin-left:15px;
+    color:#0d6efd;
+}
+
+/* TEXT */
+
+.flow-step h5{
+    font-size:18px;
+    margin-bottom:8px;
+}
+
+.flow-step p{
+    font-size:14px;
+    color:#666;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .flow-container{
+        flex-direction:column;
+    }
+
+    .flow-step{
+        flex-direction:column;
+    }
+
+    .step-arrow{
+        transform:rotate(90deg);
+        margin:15px 0;
+    }
+}
+
+/* Navbar customization */
+.navbar-custom { background-color: #00274d !important; }
+.navbar-custom .navbar-brand, .navbar-custom .nav-link { color: white !important; }
+.navbar-custom .nav-link { position: relative; }
+.navbar-custom .nav-link::after { content: ''; position: absolute; width: 0; height: 2px; bottom: 0; left: 0; background: #fff; transition: width 0.3s; }
+.navbar-custom .nav-link:hover::after { width: 100%; }
+.navbar-custom .nav-link.active::after { width: 100%; }
+
+/* button styles */
+.btn-primary { background-color: #0056b3 !important; border: none; }
+
+/* Card lift effect used on school cards */
+.hover-lift {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.hover-lift:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+}
+
+/* Login modal and card styling */
+#loginModal .modal-content {
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  overflow: hidden;
+}
+#loginModal .modal-header {
+  background: #0277bd;
+  color: #fff;
+  border-bottom: none;
+}
+#loginModal .modal-body {
+  padding: 2rem;
+}
+#loginModal .tab {
+  cursor: pointer;
+  padding: 12px 0;
+  flex: 1;
+  text-align: center;
+  font-weight: 500;
+  transition: background 0.3s, color 0.3s;
+}
+#loginModal .tab.active { background: #e3f2fd; color: #0277bd; }
+
+/* navbar login button spacing */
+#loginBtn {
+  margin-left: 1rem;
+}
+
+.btn-primary:hover, .btn-primary:focus { background-color: #003d80 !important; }
+
+/* Flowchart arrows */
+.flowchart { align-items: center; }
+
+/* card lift on hover */
+.hover-lift { transition: transform 0.2s, box-shadow 0.2s; }
+.hover-lift:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.15); }
+
+/* School card listing page styling */
+.school-card-img {
+  height: 220px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 0.5rem 0.5rem 0 0;
+  display: block;
+}
+
+#schools-container .card {
+  border-radius: 0.5rem;
+  border: none;
+  overflow: hidden;
+}
+
+/* form elements */
+input, select, textarea, .form-control { border-radius: 0.4rem; }
+button { border-radius: 0.4rem; }
+.flow-step { position: relative; display: flex; align-items: center; justify-content: center; }
+.step-arrow { font-size: 2rem; color: #666; margin: 0 10px; }
+.flow-step:last-child .step-arrow { display: none; }
+@media (max-width: 768px) {
+  .step-arrow { display: none; }
+}
+
+/* School Details Page Styling */
+
+/* Full-width carousel wrapper */
+.school-carousel-wrapper {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+}
+
+#school-details-container .carousel {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Fixed height carousel for consistent display */
+#school-details-container .carousel-inner {
+  height: 450px;
+  background-color: #f2f2f2;
+}
+
+/* carousel slides: center content with gray backdrop */
+#school-details-container .carousel-item {
+  height: 450px;
+  background-color: #f2f2f2;   /* light gray for empty sides */
+  text-align: center;
+}
+
+/* Only active carousel items use flex to center their content */
+#school-details-container .carousel-item.active {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#school-details-container .carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;            /* zoom small images to fill area */
+  border-radius: 0.6rem;        /* rounded corners */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* School header section */
+.school-header {
+  padding: 2rem 0;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.school-header h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #00274d;
+  margin-bottom: 1rem;
+}
+
+.school-meta p {
+  font-size: 1rem;
+  margin: 0.5rem 0;
+}
+
+.school-meta .text-warning {
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+/* About section */
+.about-section {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 0.8rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border-left: 4px solid #0277bd;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #00274d;
+  margin-bottom: 1.5rem;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #0277bd, #00b4d8);
+  border-radius: 2px;
+}
+
+.about-description {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #555;
+  margin: 0;
+}
+
+/* School Info Grid */
+.school-info-section {
+  width: 100%;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.info-card {
+  background: #ffffff;
+  border-radius: 0.8rem;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border-top: 4px solid #0277bd;
+  transition: all 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.info-card h5 {
+  color: #00274d;
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.info-card h5 i {
+  color: #0277bd;
+  font-size: 1.1rem;
+}
+
+.info-content {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.info-content p {
+  margin-bottom: 0.8rem;
+  line-height: 1.6;
+}
+
+.info-content p:last-child {
+  margin-bottom: 0;
+}
+
+.info-content strong {
+  color: #333;
+  font-weight: 600;
+}
+
+.facilities-list,
+.achievements-list {
+  padding-left: 1.5rem;
+  margin: 0;
+}
+
+.facilities-list li,
+.achievements-list li {
+  margin-bottom: 0.6rem;
+  line-height: 1.6;
+}
+
+.admission-card {
+  border-top-color: #4caf50;
+}
+
+.admission-card h5 i {
+  color: #4caf50;
+}
+
+.admission-status {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.badge {
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Details page cards and carousel */
+#school-details-container .card {
+  border-radius: 0.8rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+#school-details-container .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Responsive Design */
+
+/* Tablet (768px to 1024px) */
+@media (max-width: 1024px) {
+  .info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .school-header h1 {
+    font-size: 2rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+}
+
+/* Mobile (less than 768px) */
+@media (max-width: 768px) {
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .school-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .school-header {
+    padding: 1.5rem 0;
+  }
+
+  .section-title {
+    font-size: 1.3rem;
+  }
+
+  .about-section {
+    padding: 1.5rem;
+  }
+
+  .info-card {
+    padding: 1.2rem;
+  }
+
+  #school-details-container .carousel-inner {
+    height: 300px;
+  }
+
+  #school-details-container .carousel-item {
+    height: 300px;
+  }
+
+  .school-card-img {
+    height: 180px;
+  }
+}
+
+/* Small mobile (less than 480px) */
+@media (max-width: 480px) {
+  .school-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .section-title {
+    font-size: 1.1rem;
+  }
+
+  #school-details-container .carousel-inner {
+    height: 250px;
+  }
+
+  #school-details-container .carousel-item {
+    height: 250px;
+  }
+
+  .info-card h5 {
+    font-size: 1rem;
+  }
+
+  .info-content {
+    font-size: 0.9rem;
+  }
+}
+
+
+
+/* Footer */
+footer {
+  background: #004080;
+  color: white;
+  text-align: center;
+  padding: 12px;
+}
